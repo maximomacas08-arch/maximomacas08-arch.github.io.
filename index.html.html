@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Manual Digital Microsoft Office</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        /* ===== PÁGINA PRINCIPAL ===== */
+        .inicio {
+            height: 100vh;
+            background-color: #003366;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .inicio h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .inicio p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn-ingresar {
+            background-color: #0059b3;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .btn-ingresar:hover {
+            background-color: #0073e6;
+        }
+
+        /* ===== CONTENIDO GENERAL ===== */
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #0059b3;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .tarjeta {
+            background-color: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: scale(1.05);
+        }
+
+        .tarjeta h2 {
+            color: #003366;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .glosario {
+            background-color: white;
+            margin: 30px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .glosario h2 {
+            text-align: center;
+            color: #003366;
+        }
+
+        .glosario h3 {
+            color: #0059b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== PÁGINA PRINCIPAL ===== -->
+<section class="inicio">
+    <h1>Manual de Herramientas de Microsoft Office</h1>
+    <p>
+        Recurso educativo digital para los estudiantes de 8vo año<br>
+        Unidad Educativa “Ismael Pérez Pazmiño”<br>
+        Periodo Lectivo 2025 - 2026
+    </p>
+    <a href="#contenido" class="btn-ingresar">Ingresar al Manual</a>
+</section>
+
+<!-- ===== CONTENIDO DEL MANUAL ===== -->
+<div id="contenido">
+
+<header>
+    <h1>Manual Digital de Microsoft Office</h1>
+    <p>Unidad Educativa “Ismael Pérez Pazmiño”</p>
+    <p>8vo Año – Periodo Lectivo 2025 - 2026</p>
+</header>
+
+<nav>
+    <a href="#word">Word</a>
+    <a href="#excel">Excel</a>
+    <a href="#powerpoint">PowerPoint</a>
+    <a href="#outlook">Outlook</a>
+    <a href="#onenote">OneNote</a>
+    <a href="#access">Access</a>
+    <a href="#publisher">Publisher</a>
+    <a href="#teams">Teams</a>
+    <a href="#glosario">Glosario</a>
+</nav>
+
+<section class="contenedor">
+
+    <div class="tarjeta" id="word">
+        <h2>Microsoft Word</h2>
+        <p>Procesador de texto utilizado para crear documentos escritos.</p>
+        <ul>
+            <li>Redacción de tareas e informes</li>
+            <li>Formato de texto</li>
+            <li>Inserción de imágenes y tablas</li>
+        </ul>
+    </div>
+
+    <div class="tarjeta" id="excel">
+        <h2>Microsoft Excel</h2>
+        <p>Programa de hojas de cálculo para organizar datos.</p>
+        <ul>
+            <li>Uso de filas y columnas</li>
+            <li>Fórmulas básicas</li>
+            <li>Gráficos</li>
+        </ul>
+    </div>
+
+    <div class="tarjeta" id="powerpoint">
+        <h2>Microsoft PowerPoint</h2>
+        <p>Aplicación para crear presentaciones.</p>
+        <ul>
+            <li>Diapositivas</li>
+            <li>Animaciones</li>
+            <li>Exposiciones</li>
+        </ul>
+    </div>
+
+    <div class="tarjeta" id="outlook">
+        <h2>Microsoft Outlook</h2>
+        <p>Servicio de correo electrónico.</p>
+        <ul>
+            <li>Enviar correos</li>
+            <li>Calendario</li>
+            <li>Organización</li>
+        </ul>
+    </div>
+
+    <div class="tarjeta" id="onenote">
+        <h2>Microsoft OneNote</h2>
+        <p>Cuaderno digital para tomar apuntes.</p>
+        <ul>
+            <li>Notas de clase</li>
+            <li>Organización</li>
+            <li>Imágenes</li>
+        </ul>
+    </div>
+
+    <div class="tarjeta" id="access">
+        <h2>Microsoft Access</h2>
+        <p>Programa para bases de datos.</p>
+        <ul>
+            <li>Tablas</li>
+            <li>Registros</li>
+            <li>Consultas</li>
+        </ul>
+    </div>
+
+    <div class="tarjeta" id="publisher">
+        <h2>Microsoft Publisher</h2>
+        <p>Diseño de publicaciones.</p>
+        <ul>
+            <li>Afiches</li>
+            <li>Trípticos</li>
+            <li>Volantes</li>
+        </ul>
+    </div>
+
+    <div class="tarjeta" id="teams">
+        <h2>Microsoft Teams</h2>
+        <p>Comunicación y clases virtuales.</p>
+        <ul>
+            <li>Videollamadas</li>
+            <li>Chats</li>
+            <li>Trabajo en equipo</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="glosario" id="glosario">
+    <h2>Glosario Tecnológico</h2>
+
+    <h3>HTML</h3>
+    <p>Lenguaje de Marcado de Hipertexto usado para crear páginas web.</p>
+
+    <h3>CSS</h3>
+    <p>Lenguaje que da diseño y estilo a las páginas web.</p>
+
+    <h3>JavaScript</h3>
+    <p>Lenguaje que permite agregar interactividad a las páginas web.</p>
+</section>
+
+<footer>
+    <p>Manual Digital Educativo – Microsoft Office</p>
+</footer>
+
+</div>
+
+</body>
+</html>
